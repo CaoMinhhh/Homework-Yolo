@@ -1,0 +1,6 @@
+# Bỏ qua các thư mục dataset
+crack-segmentation/
+fire-smoke-yolov8-1/
+
+# Bỏ qua các file trọng số mô hình nặng
+*.pt
